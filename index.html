@@ -1,36 +1,55 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+  @keyframes aparecer {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  header { animation: aparecer 0.8s ease-out; }
+</style>
     <title>Vicente Méndez | Portafolio</title>
   </head>
-  <body
-    class="font-sans bg-gray-900 text-gray-50 leading-relaxed max-w-3xl mx-auto p-5"
-  >
+  <body class="font-sans bg-neutral-900 text-gray-50 leading-relaxed">
+
+    <nav class="sticky top-0 z-10 bg-neutral-900900 border-b border-gray-800">
+  <div class="px-5 py-3 flex items-center justify-between gap-4">
+    <a href="#">
+      <img src="public/van.png" alt="Inicio" class="h-15 w-15">
+    </a>
+    <div class="flex flex-wrap justify-center gap-x-6 gap-y-2">
+      <a class="hover:text-violet-400 transition hover:text-violet-400" href="#sobre-mi">Sobre mí</a>
+      <a class="hover:text-violet-400 transition hover:text-violet-400" href="#experiencia">Experiencia</a>
+      <a class="hover:text-violet-400 transition hover:text-violet-400" href="#proyectos">Proyectos</a>
+      <a class="hover:text-violet-400 transition hover:text-violet-400" href="#habilidades">Habilidades</a>
+      <a class="hover:text-violet-400 transition hover:text-violet-400" href="#contacto">Contacto</a>
+    </div>
+    <div class="w-10"></div>
+  </div>
+    </nav>
+    <div class="max-w-3xl mx-auto px-5 pb-5">
+  <header class="text-center">
     <header class="text-center">
       <img
         src="public/foto.png"
         alt="Foto"
         class="mt-6 mb-4 mx-auto h-60 w-60 rounded-full object-cover object-center shadow-md ring-1 ring-black-100"
       />
-      <h1 class="text-4xl font-bold text-violet-50">
+      <h1 class="text-4xl font-bold bg-linear-to-r from-violet-400 to-fuchsia-500 bg-clip-text text-transparent">
         Vicente Osvaldo Méndez Pereira
       </h1>
       <p>
         Ingeniero informático con habilidades fullstack. Cuento con proyectos
         reales en producción.
       </p>
-      <nav class="flex flex-wrap justify-center gap-6">
-        <a class="hover:text-sky-400" href="public/cv.pdf" download>Descargar CV</a>
-        <a class="hover:text-sky-400" href="#sobre-mi">Sobre mí</a>
-        <a class="hover:text-sky-400" href="#experiencia">experiencia</a>
-        <a class="hover:text-sky-400" href="#proyectos">Proyectos</a>
-        <a class="hover:text-sky-400" href="#habilidades">Habilidades</a>
-        <a class="hover:text-sky-400" href="#contacto">Contactos</a>
-      </nav>
+      <br>
+      <a href="public/cv.pdf"
+        download class="inline-block rounded-full bg-violet-500 px-5 py-2 font-semibold text-white shadow-[0_0_20px_rgba(139,92,246,0.7)] transition duration-300 hover:scale-105 hover:bg-fuchsia-500">Descargar CV</a>
     </header>
+
     <main>
       <section class="mt-10" id="sobre-mi">
         <h2 class="text-2xl font-bold text-violet-50 mb-4">Sobre mí</h2>
@@ -48,9 +67,9 @@
         <h2 class="text-2xl font-bold text-violet-50 mb-4">
           Experiencia laboral
         </h2>
-        <article class="bg-gray-800 rounded-xl p-6 border border-gray-700">
+        <article class="bg-neutral-900800 rounded-xl p-6 border border-gray-700 transition duration-300 hover:-translate-y-1 hover:border-violet-500 hover:shadow-[0_0_25px_rgba(139,92,246,0.4)]">
           <p class="text-sm text-gray-400">Feb 2026 – Actualidad</p>
-          <h3 class="text-xl font-semibold text-sky-400">Desarrollador Full Stack</h3>
+          <h3 class="text-xl font-semibold text-violet-400">Desarrollador Full Stack</h3>
           <p class="mb-4">Botillería Los Primochos</p>
           </h3>
           <ul class="list-disc pl-6 space-y-2">
@@ -94,8 +113,8 @@
 
       <section class="mt-10" id="proyectos">
         <h2 class="text-2xl font-bold text-violet-50 mb-4">Proyectos</h2>
-        <article class="bg-gray-800 rounded-xl p-6 border border-gray-700">
-          <h3 class="text-xl font-semibold text-sky-400">ComandaME</h3>
+        <article class="bg-neutral-900800 rounded-xl p-6 border border-gray-700 transition duration-300 hover:-translate-y-1 hover:border-violet-500 hover:shadow-[0_0_25px_rgba(139,92,246,0.4)]">
+          <h3 class="text-xl font-semibold text-violet-400">ComandaME</h3>
           <p class="text-sm text-gray-400">
             Proyecto de título en equipo · INACAP
           </p>
@@ -145,12 +164,12 @@
         <h2 class="text-2xl font-bold text-violet-50 mb-4">Contacto</h2>
         <div class="flex gap-6">
           <a
-            class="hover:text-sky-400"
+            class="hover:text-violet-400"
             href="https://www.linkedin.com/in/vicente-méndez-pereira"
             >LinkedIn</a
           >
           <a
-            class="hover:text-sky-400"
+            class="hover:text-violet-400"
             href="mailto:vicente.mendez.dev@gmail.com"
             >Correo</a
           >
