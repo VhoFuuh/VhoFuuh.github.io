@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Vicente Méndez | Portafolio</title>
+  </head>
+  <body
+    class="font-sans bg-gray-900 text-gray-50 leading-relaxed max-w-3xl mx-auto p-5"
+  >
+    <header class="text-center">
+      <img
+        src="public/foto.png"
+        alt="Foto"
+        class="mt-6 mb-4 mx-auto h-60 w-60 rounded-full object-cover object-center shadow-md ring-1 ring-black-100"
+      />
+      <h1 class="text-4xl font-bold text-violet-50">
+        Vicente Osvaldo Méndez Pereira
+      </h1>
+      <p>
+        Ingeniero informático con habilidades fullstack. Cuento con proyectos
+        reales en producción.
+      </p>
+      <nav class="flex flex-wrap justify-center gap-6">
+        <a class="hover:text-sky-400" href="public/cv.pdf" download>Descargar CV</a>
+        <a class="hover:text-sky-400" href="#sobre-mi">Sobre mí</a>
+        <a class="hover:text-sky-400" href="#experiencia">experiencia</a>
+        <a class="hover:text-sky-400" href="#proyectos">Proyectos</a>
+        <a class="hover:text-sky-400" href="#habilidades">Habilidades</a>
+        <a class="hover:text-sky-400" href="#contacto">Contactos</a>
+      </nav>
+    </header>
+    <main>
+      <section class="mt-10" id="sobre-mi">
+        <h2 class="text-2xl font-bold text-violet-50 mb-4">Sobre mí</h2>
+        <p>
+          Ingeniero en Informática titulado de INACAP, con experiencia práctica
+          en desarrollo full stack, bases de datos y servicios en la nube.
+          Desarrollé y puse en producción, para un cliente real, un sistema de
+          punto de venta e inventario y una plataforma web de sorteos integrados
+          mediante una base de datos compartida. Busco mi primera oportunidad
+          como desarrollador junior.
+        </p>
+      </section>
+
+      <section class="mt-10" id="experiencia">
+        <h2 class="text-2xl font-bold text-violet-50 mb-4">
+          Experiencia laboral
+        </h2>
+        <article class="bg-gray-800 rounded-xl p-6 border border-gray-700">
+          <p class="text-sm text-gray-400">Feb 2026 – Actualidad</p>
+          <h3 class="text-xl font-semibold text-sky-400">Desarrollador Full Stack</h3>
+          <p class="mb-4">Botillería Los Primochos</p>
+          </h3>
+          <ul class="list-disc pl-6 space-y-2">
+            <li>
+              Levanté requerimientos con el cliente y desarrollé un sistema de
+              punto de venta (POS) e inventario de escritorio con Electron, que
+              reemplazó el control manual de ventas e inventario y se usa a
+              diario en el local.
+            </li>
+            <li>
+              Desarrollé una plataforma web de sorteos para clientes, con
+              frontend en HTML/JavaScript, backend en Supabase y despliegue en
+              Vercel.
+            </li>
+            <li>
+              Integré ambos sistemas mediante una base de datos compartida en la
+              nube, que sincroniza las boletas del POS y gestiona participantes
+              y ganadores.
+            </li>
+            <li>
+              Implementé un respaldo en la nube para proteger los datos de
+              ventas e inventario.
+            </li>
+            <li>
+              Adapté la aplicación a un computador antiguo del local (procesador
+              de 2011), ajustando la versión de Electron y generando un
+              instalador para Windows.
+            </li>
+            <li>
+              Me encargué de las pruebas, la instalación y la puesta en marcha,
+              y sigo dando soporte y mejoras al sistema, usando herramientas de
+              IA generativa como apoyo en el desarrollo.
+            </li>
+          </ul>
+          <p class="my-3">
+            <strong>Tecnologías:</strong> Electron, JavaScript, NeDB, Supabase,
+            Vercel, Git.
+          </p>
+        </article>
+      </section>
+
+      <section class="mt-10" id="proyectos">
+        <h2 class="text-2xl font-bold text-violet-50 mb-4">Proyectos</h2>
+        <article class="bg-gray-800 rounded-xl p-6 border border-gray-700">
+          <h3 class="text-xl font-semibold text-sky-400">ComandaME</h3>
+          <p class="text-sm text-gray-400">
+            Proyecto de título en equipo · INACAP
+          </p>
+          <p class="my-3">
+            Sistema web de comandas para restaurantes que reemplaza los pedidos
+            en papel y comunica en tiempo real a garzones, cocina y
+            administración.
+          </p>
+          <ul class="list-disc pl-6 space-y-2">
+            <li>Roles de administrador, garzón y cocina.</li>
+            <li>Gestión de menú, mesas, pedidos, propinas y reportes.</li>
+            <li>Trabajo de campo en dos restaurantes del Gran Concepción.</li>
+          </ul>
+          <p class="my-3">
+            <strong>Tecnologías:</strong> React, TypeScript, Node.js, Express,
+            PostgreSQL, Socket.IO, Docker, Railway.
+          </p>
+          <img src="public/ComandaME.png" alt="ComandaME">
+        </article>
+      </section>
+
+      <section class="mt-10" id="habilidades">
+        <h2 class="text-2xl font-bold text-violet-50 mb-4">Habilidades</h2>
+
+        <h3 class="text-xl font-semibold">Técnicas</h3>
+        <ul class="list-disc pl-6 space-y-2">
+          <li>Lenguajes: JavaScript, Python, HTML, CSS.</li>
+          <li>Frameworks y plataformas: Electron, Flask, Supabase, Vercel.</li>
+          <li>
+            Bases de datos: modelado y gestión de bases de datos, Supabase,
+            NeDB.
+          </li>
+          <li>
+            Herramientas: Git, Power BI, IA generativa como apoyo en el
+            desarrollo.
+          </li>
+        </ul>
+
+        <h3 class="text-xl font-semibold">Blandas</h3>
+        <ul class="list-disc pl-6 space-y-2">
+          <li>Buena comunicación</li>
+          <li>Trabajo en equipo</li>
+        </ul>
+      </section>
+
+      <section class="mt-10" id="contacto">
+        <h2 class="text-2xl font-bold text-violet-50 mb-4">Contacto</h2>
+        <div class="flex gap-6">
+          <a
+            class="hover:text-sky-400"
+            href="https://www.linkedin.com/in/vicente-méndez-pereira"
+            >LinkedIn</a
+          >
+          <a
+            class="hover:text-sky-400"
+            href="mailto:vicente.mendez.dev@gmail.com"
+            >Correo</a
+          >
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
